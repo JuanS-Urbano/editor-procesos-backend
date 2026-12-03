@@ -70,4 +70,4 @@ Trabajé principalmente en la **capa de servicios y reglas de negocio** (validac
 
 ## Equipo
 
-Juan Sebastián Urbano · Pardo250 · Khamarhack · Julio César Useche Llanos
+Juan Sebastian Urbano · Pardo250 · Khamarhack · Julio César Useche Llanos
