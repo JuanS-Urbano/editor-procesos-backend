@@ -10,7 +10,7 @@ import static org.assertj.core.api.Assertions.assertThat;
 class JwtServiceTest {
 
     private JwtService jwtService;
-    private final String SECRET = "G3d!P9rXqZ#2mK7vNs8eYwQ4tL6bJcAhU0iF5oRxCpWaDnMkTjE1yuBzlHsIVfOg";
+    private final String SECRET = "clave-solo-para-tests-no-usar-en-produccion-0123456789abcdefghij";
 
     @BeforeEach
     void setUp() {
