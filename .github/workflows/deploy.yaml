@@ -56,6 +56,15 @@ jobs:
           --docker-email=deploy@editorprocesos.com \
           --namespace=grupo23 \
           --dry-run=client -o yaml | sudo microk8s kubectl apply -f -
+    - name: Create app secrets from GitHub Secrets
+      run: |
+        sudo microk8s kubectl create secret generic editorprocesos-secrets \
+          --from-literal=DB_URL="${{ secrets.DB_URL }}" \
+          --from-literal=DB_USERNAME="${{ secrets.DB_USERNAME }}" \
+          --from-literal=DB_PASSWORD="${{ secrets.DB_PASSWORD }}" \
+          --from-literal=JWT_SECRET="${{ secrets.JWT_SECRET }}" \
+          --namespace=grupo23 \
+          --dry-run=client -o yaml | sudo microk8s kubectl apply -f -
     - name: Apply Kubernetes deployment
       run: sudo microk8s kubectl apply -f k8s/deployment.yaml
     - name: Restart Kubernetes deployment
